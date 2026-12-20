@@ -15,7 +15,6 @@
 <div id="nf"><div><h1>404</h1><p>That page doesn't exist.</p><a href="#top">Go home</a></div></div>
 <div id="toasts" aria-live="polite"></div>
 <button id="up" aria-label="Back to top">↑</button>
-
 <nav aria-label="Main"><div class="wrap">
   <a class="logo" href="#top">🔥 Fire Risk</a>
   <button id="mb" aria-label="Menu" aria-expanded="false">☰</button>
@@ -26,7 +25,6 @@
     <button id="lg">Log in</button>
   </div>
 </div></nav>
-
 <header class="hero" id="top" data-n="Classifier"><div class="wrap">
   <h1>Forest Fire Risk Classifier</h1>
   <div class="demo">
@@ -43,9 +41,7 @@
   </div>
   <div class="stats"><div><b id="c1">0</b>Readings</div><div><b id="c2">0</b>HIGH days</div><div><b id="c3">0</b>Calm-day streak</div></div>
 </div></header>
-
 <div class="wrap crumb" id="bc">Home</div>
-
 <section id="learn" data-n="Learn"><div class="wrap rv">
   <h2>Learn</h2>
   <div class="tabs" role="tablist"><button class="b" role="tab" aria-selected="true" data-p="p1">Rules</button><button class="b" role="tab" aria-selected="false" data-p="p2">Edge cases</button><button class="b" role="tab" aria-selected="false" data-p="p3">C code</button></div>
@@ -63,12 +59,9 @@
     <details><summary>Decimals</summary>34.9 stays 34.9. <button class="b" data-v="34.9 30 20">Try</button></details></div>
   <div id="p3" class="pn" hidden><button class="b" id="cp" style="margin-bottom:8px">Copy code</button>
 <pre id="code">#include &lt;stdio.h&gt;
-
 int main() {
     float temperature, humidity, wind_speed;
-
     scanf("%f %f %f", &amp;temperature, &amp;humidity, &amp;wind_speed);
-
     if (humidity &lt; 0 || humidity &gt; 100 || wind_speed &lt; 0 || wind_speed &gt; 200) {
         printf("INVALID INPUT");
     }
@@ -81,11 +74,9 @@ int main() {
     else {
         printf("LOW");
     }
-
     return 0;
 }</pre></div>
 </div></section>
-
 <section id="log" data-n="Log" style="background:var(--card)"><div class="wrap rv">
   <h2>Reading log</h2>
   <div class="bar noprint">
@@ -102,7 +93,6 @@ int main() {
     <button class="b" id="bk">Backup</button><label class="b">Restore<input id="rs" type="file" accept=".json" hidden></label><button class="b" id="rb">Previous version</button>
     <button class="b" id="pd">PDF</button><button class="b" id="sn">Snapshot</button></div>
 </div></section>
-
 <section id="insights" data-n="Insights"><div class="wrap rv">
   <h2>Insights</h2>
   <div id="al" class="alert" style="background:var(--pine2)">No readings yet</div>
@@ -115,7 +105,6 @@ int main() {
     <div class="card"><h3>Profile</h3><p id="pf">Log in to see your dashboard.</p><div class="bar noprint"><input id="rm" type="number" min="1" value="60" style="width:80px" aria-label="Minutes"><button class="b" id="rmb">Remind me</button></div></div>
   </div>
 </div></section>
-
 <section id="tools" style="background:var(--card)"><div class="wrap">
   <div class="grid">
     <div class="card" id="planner"><h3>Scenario planner</h3><p id="plan"></p></div>
@@ -123,11 +112,8 @@ int main() {
     <div class="card" id="tests"><h3>Engine tests</h3><button class="b" id="rt">Run tests</button><ul id="tl"></ul></div>
   </div>
 </div></section>
-
 <footer>Forest Fire Risk Classifier · Team Catalyst Crew</footer>
-
 <dialog id="dlg"><form method="dialog" id="df"><div id="db"></div><div class="bar" style="margin-top:12px;justify-content:flex-end"><button class="b" value="no" id="dn">Cancel</button><button class="b" value="ok" id="dk">OK</button></div></form></dialog>
-
 <script src="script.js"></script>
 </body>
 </html>
